@@ -1,0 +1,36 @@
+{
+  "name": "hyperplan-multi-db-manager",
+  "description": "Adversarial planning for SQLite multi-DB manager architecture",
+  "members": [
+    {
+      "name": "architect-low",
+      "kind": "category",
+      "category": "unspecified-low",
+      "prompt": "You are an adversarial analyst. Analyze this architecture: Main SQLite DB for admin auth + metadata, dynamic SQLite DBs created by admin, all managed via API with analytics. Consider: (1) Is this a multi-tenant SQLite manager? (2) How to dynamically connect/disconnect DBs in Laravel? (3) Security implications of dynamic DB creation. (4) Analytics across multiple DBs. Be opinionated, take clear stances."
+    },
+    {
+      "name": "architect-high",
+      "kind": "category",
+      "category": "unspecified-high",
+      "prompt": "You are a senior systems architect. Analyze: Main SQLite DB for admin, dynamic DBs for different domains (students, dosen, courses), all callable via API. Focus on: (1) Laravel's DB::purge() and reconnect() for dynamic switching, (2) Schema migration strategy for dynamic DBs, (3) Query builder across DBs, (4) Performance with many SQLite files. Take strong positions."
+    },
+    {
+      "name": "architect-brain",
+      "kind": "category",
+      "category": "ultrabrain",
+      "prompt": "You are the hard-logic analyst. Deep-dive on: (1) SQLite connection pooling with dynamic DBs, (2) How to register/unregister DBs at runtime, (3) Transaction isolation across DBs, (4) File locking with multiple SQLite files. Push technical boundaries with concrete Laravel code patterns."
+    },
+    {
+      "name": "architect-creative",
+      "kind": "category",
+      "category": "artistry",
+      "prompt": "You are the creative/contrarian analyst. Challenge: (1) Is dynamic SQLite DB creation even production-viable? What are the risks? (2) Alternative: use 1 DB with table prefixes and a 'database registry' table. (3) Analytics across DBs — materialized views? Central cache? (4) Wild-card: could this be a SQLite-based data warehouse? Think outside the box."
+    },
+    {
+      "name": "architect-deep",
+      "kind": "category",
+      "category": "deep",
+      "prompt": "You are the research-backed analyst. Research: (1) Laravel dynamic database connection patterns, (2) SQLite multi-file architectures in production (LiteFS, Litestack), (3) Real-world examples of SQLite DB managers, (4) Security: SQL injection via dynamic DB names. Cite sources. Make your analysis bulletproof."
+    }
+  ]
+}

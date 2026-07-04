@@ -1,0 +1,36 @@
+{
+  "name": "hyperplan-frontend-dashboard",
+  "description": "Adversarial planning for Laravel admin dashboard frontend",
+  "members": [
+    {
+      "name": "ui-architect",
+      "kind": "category",
+      "category": "visual-engineering",
+      "prompt": "You are a UI/UX architect. Analyze this frontend requirements: Login page + Admin Dashboard for multi-DB SQLite manager. Features: CRUD for students/dosens/courses/enrollments, domain management, analytics with charts. Tech stack: Laravel 12 backend API, need to choose frontend framework. Consider: (1) React vs Vue vs Livewire vs Blade, (2) Component architecture, (3) State management, (4) Chart libraries for analytics, (5) No AI slop UI - must look professional like Linear/Stripe. Take strong positions."
+    },
+    {
+      "name": "frontend-high",
+      "kind": "category",
+      "category": "unspecified-high",
+      "prompt": "You are a senior frontend architect. Analyze: Building admin dashboard for multi-DB SQLite manager with Laravel 12 API backend. Focus on: (1) Authentication flow with Sanctum tokens, (2) API integration patterns, (3) CRUD form handling with validation, (4) DataTable implementations, (5) Real-time analytics updates. Take strong positions on architecture."
+    },
+    {
+      "name": "frontend-brain",
+      "kind": "category",
+      "category": "ultrabrain",
+      "prompt": "You are the hard-logic frontend analyst. Deep-dive on: (1) State management for multi-domain data, (2) Optimistic updates for CRUD operations, (3) Error handling patterns, (4) Loading states and skeleton screens, (5) Performance optimization (code splitting, lazy loading). Push technical boundaries."
+    },
+    {
+      "name": "frontend-creative",
+      "kind": "category",
+      "category": "artistry",
+      "prompt": "You are the creative/contrarian analyst. Challenge: (1) Is SPA necessary or can we use server-rendered withLivewire/Blade? (2) What design system to use? (3) Chart alternatives (Chart.js vs Recharts vs ApexCharts), (4) Mobile responsiveness approach, (5) Dark mode support. Think outside the box."
+    },
+    {
+      "name": "frontend-deep",
+      "kind": "category",
+      "category": "deep",
+      "prompt": "You are the research-backed analyst. Research: (1) Laravel Livewire vs Inertia.js vs API-first React, (2) Best admin dashboard frameworks (Filament, Nova, custom), (3) Chart libraries benchmark, (4) Authentication patterns with Laravel Sanctum, (5) Real-world examples of similar dashboards. Cite sources."
+    }
+  ]
+}
